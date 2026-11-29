@@ -1060,3 +1060,6 @@ html[data-theme="dark"] .pillars-blog h1 { color: #f1f6f3; }
   }
   html[data-theme="dark"] .hero .photo { box-shadow: 0 14px 40px rgba(0, 0, 0, 0.55); }
 }
+
+/* Versi citati nelle schede dei percorsi */
+.percorso-body .percorso-verso { margin-top: -0.4rem; font-style: italic; text-align: left; text-align-last: left; hyphens: none; -webkit-hyphens: none; margin-left: 1.2rem; line-height: 1.5; }
