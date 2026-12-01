@@ -1063,3 +1063,13 @@ html[data-theme="dark"] .pillars-blog h1 { color: #f1f6f3; }
 
 /* Versi citati nelle schede dei percorsi */
 .percorso-body .percorso-verso { margin-top: -0.4rem; font-style: italic; text-align: left; text-align-last: left; hyphens: none; -webkit-hyphens: none; margin-left: 1.2rem; line-height: 1.5; }
+
+/* Con dieci cerchi l'ultimo resta solo sull'ultima riga: lo centro */
+.percorsi-grid li:last-child:nth-child(3n+1) { grid-column: 2; }
+
+/* Dieci cerchi su schermo largo: due file da cinque, così non finiscono sotto il piede della pagina */
+@media (min-width: 1000px) {
+  .pillars-percorsi .pillars-inner { max-width: 66rem; }
+  .percorsi-grid { max-width: 64rem; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .percorsi-grid li:last-child:nth-child(3n+1) { grid-column: auto; }
+}
