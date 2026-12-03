@@ -1,6 +1,6 @@
 ---
 title: La pappa
-date: 2026-12-03
+date: 2026-12-02
 draft: false
 image: /images/blog/WhatsApp Image 2026-12-02 at 11.05.44.jpeg
 image_alt: ''
