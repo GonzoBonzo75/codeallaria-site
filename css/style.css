@@ -1085,3 +1085,10 @@ html[data-theme="dark"] .pillars-blog h1 { color: #f1f6f3; }
   .percorso-duofoto { padding: 0.6rem 0.6rem 0; gap: 0.5rem; align-items: flex-start; }
   .percorso-duofoto img { height: auto; width: calc(50% - 0.25rem); }
 }
+
+/* Scheda con foto orizzontale mostrata per intero, accanto al testo */
+@media (min-width: 701px) {
+  .percorso-dialog.percorso-rect.percorso-lato { width: min(62rem, calc(100% - 2rem)); }
+  .percorso-dialog.percorso-rect.percorso-lato[open] { grid-template-columns: auto minmax(0, 1fr); }
+  .percorso-rect.percorso-lato .percorso-photo { width: 26rem; height: auto; max-height: none; align-self: center; margin-left: 1.2rem; aspect-ratio: var(--foto-ratio, 16 / 9); object-fit: cover; border-radius: 12px; }
+}
