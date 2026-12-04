@@ -1073,3 +1073,15 @@ html[data-theme="dark"] .pillars-blog h1 { color: #f1f6f3; }
   .percorsi-grid { max-width: 64rem; grid-template-columns: repeat(5, minmax(0, 1fr)); }
   .percorsi-grid li:last-child:nth-child(3n+1) { grid-column: auto; }
 }
+
+/* Scheda con due foto verticali affiancate, mostrate per intero */
+.percorso-duofoto { display: flex; gap: 0.6rem; align-items: center; justify-content: center; padding: 1.2rem 0 1.2rem 1.2rem; }
+.percorso-duofoto img { height: 22rem; width: auto; aspect-ratio: var(--r, 3 / 4); object-fit: cover; border-radius: 12px; display: block; }
+@media (min-width: 701px) {
+  .percorso-dialog.percorso-rect.percorso-duo { width: min(64rem, calc(100% - 2rem)); }
+  .percorso-dialog.percorso-rect.percorso-duo[open] { grid-template-columns: auto minmax(0, 1fr); }
+}
+@media (max-width: 700px) {
+  .percorso-duofoto { padding: 0.6rem 0.6rem 0; gap: 0.5rem; align-items: flex-start; }
+  .percorso-duofoto img { height: auto; width: calc(50% - 0.25rem); }
+}
