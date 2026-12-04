@@ -1,7 +1,7 @@
 ---
 title: Cane stanco, cane felice
-date: 2026-12-05
-draft: true
+date: 2026-12-04
+draft: false
 image: /images/blog/WhatsApp Image 2026-12-04 at 10.31.39.jpeg
 image_alt: ''
 summary: I cani hanno bisogno sopratutto di muoversi...
