@@ -1,6 +1,6 @@
 ---
 title: Comprare o adottare?
-date: 2026-12-04
+date: 2026-12-03
 draft: false
 image: /images/blog/WhatsApp Image 2026-12-04 at 10.30.02.jpeg
 image_alt: ''
