@@ -22,6 +22,8 @@ import markdown
 import yaml
 from PIL import Image, ImageOps
 
+from versioni import aggiungi_versioni
+
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content" / "blog"
 OUT_DIR = ROOT / "blog"
@@ -141,7 +143,11 @@ def render_body(md_text):
     return out
 
 
-def page(title, description, canonical, og_image, body_html, active, og_type="website"):
+def page(*args, **kw):
+    return aggiungi_versioni(_page(*args, **kw))
+
+
+def _page(title, description, canonical, og_image, body_html, active, og_type="website"):
     ACT = ' class="active" aria-current="page"'
     nav = "\n".join(
         '      <a%s href="%s">%s</a>' % (ACT if href == active else "", href, label)

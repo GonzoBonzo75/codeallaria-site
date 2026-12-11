@@ -830,6 +830,8 @@ html[data-theme="dark"] .pillars-contatti .booking-status.error { color: #ff8a80
   font-size: clamp(2.6rem, 6vw, 3.6rem);
   box-shadow: 0 8px 22px rgba(28, 61, 48, 0.25);
 }
+.staff-avatar { overflow: hidden; }
+.staff-avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .staff-card h2 {
   margin: 0 0 0.5rem;
   font-family: "Playfair Display", Georgia, serif;
