@@ -1,5 +1,5 @@
 ---
-title: Cane stanco, cane felice
+title: Stanco fisicamente ma soprattutto mentalmente
 date: 2026-12-04
 draft: false
 image: /images/blog/WhatsApp Image 2026-12-04 at 10.31.39.jpeg
