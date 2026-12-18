@@ -19,7 +19,7 @@
   <meta property="og:image" content="https://www.codeallaria.com/images/logo-quadrato.jpg">
   <link rel="preload" as="font" type="font/woff2" href="fonts/playfair-display-700.woff2" crossorigin>
   <script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
-  <link rel="stylesheet" href="css/style.css?v=c9afd597">
+  <link rel="stylesheet" href="css/style.css?v=0db1bf9f">
 </head>
 <body class="page-light">
   <header class="site-header">
@@ -52,11 +52,13 @@
           <div class="staff-avatar"><img src="images/staff-ombretta.jpg" width="420" height="420" alt="Ombretta abbraccia sorridendo un cane lagotto in un bosco"></div>
           <h2>Ombretta</h2>
           <p class="staff-role">Addestratrice ENCI</p>
+          <button type="button" class="staff-more" data-dialog="s-ombretta">Leggi la biografia</button>
         </article>
         <article class="staff-card">
           <div class="staff-avatar"><img src="images/staff-barbara.jpg" width="420" height="420" alt="Barbara sorride con occhiali e cappellino giallo"></div>
           <h2>Barbara</h2>
           <p class="staff-role">Educatrice cinofila CSEN</p>
+          <button type="button" class="staff-more" data-dialog="s-barbara">Leggi la biografia</button>
         </article>
         <img class="pillars-logo logo-light" src="images/logo.jpg" width="1489" height="835" alt="Code all'Aria - Crescere Insieme, Percorsi Evolutivi per Cani">
         <img class="pillars-logo logo-dark" src="images/logo-scuro.png" width="800" height="449" alt="" aria-hidden="true">
@@ -78,7 +80,30 @@
       }, { passive: true });
     })();
   </script>
+  <dialog class="booking percorso-dialog staff-bio" id="s-ombretta" aria-labelledby="s-ombretta-t">
+    <button type="button" class="booking-close" aria-label="Chiudi">&times;</button>
+    <img class="percorso-photo" src="images/staff-ombretta-bio.jpg" width="900" height="1200" alt="Ombretta si china accanto a un cane weimaraner disteso sull’erba" loading="lazy">
+    <div class="percorso-body">
+      <h2 id="s-ombretta-t" class="staff-bio-name">Ombretta</h2>
+      <p class="staff-bio-motto">determinata per passione.</p>
+      <p>Laureata in Lettere antiche, è approdata quasi per caso al settore logistico/commerciale. Dopo anni di lavoro in una multinazionale, ha abbandonato quella quotidianità che le andava stretta per dedicarsi alla sua grande passione, i cani, e non se ne è mai pentita. Addestratrice ENCI dal 2017, ha come chiodo fisso la ricerca olfattiva e l’educazione intesa come legame: il legame tra un conduttore consapevole e un cane, di conseguenza, appagato.</p>
+      <p>Ha deciso di indirizzare il proprio operato e la propria formazione verso singoli binomi o gruppi molto piccoli, per garantire a ciascuno il giusto valore. Dell’esperienza professionale precedente, conserva con cura l’organizzazione, l’elasticità nelle situazioni complesse e, soprattutto, l’attenzione alle esigenze del cliente. Dimenticate quegli esperti che scelgono la cinofilia nella speranza vana di non relazionarsi con gli umani: in Code all’Aria non vi mancheranno mai la disponibilità e l’ascolto.</p>
+    </div>
+  </dialog>
+
+  <dialog class="booking percorso-dialog staff-bio staff-bio-barbara" id="s-barbara" aria-labelledby="s-barbara-t">
+    <button type="button" class="booking-close" aria-label="Chiudi">&times;</button>
+    <img class="percorso-photo" src="images/staff-barbara-bio.jpg" width="747" height="1328" alt="Barbara sorride seduta su una scala di legno con un golden retriever e un cane bianco e marrone" loading="lazy">
+    <div class="percorso-body">
+      <h2 id="s-barbara-t" class="staff-bio-name">Barbara</h2>
+      <p class="staff-bio-motto">che mette insieme i sogni.</p>
+      <p>Dopo la laurea in Scienze della comunicazione, ha conseguito la riqualifica per Educatrice professionale e intrapreso una carriera nell’ambito della disabilità che prosegue ancora oggi. Nel 2018 ha ricevuto il Diploma di Educatrice cinofila CSEN. Ha gestito per oltre due anni un asilo per cani molto felici e dal 2021, con Ombretta, il campo giochi di Code all’Aria. Con creatività ed entusiasmo, ha saputo coniugare i suoi due interessi lavorativi, dando vita alle fortunate collaborazioni tra Code all’Aria e alcuni Centri diurni.</p>
+      <p>In campo cinofilo, la sua esperienza nella comunicazione, nella socializzazione e nelle caratteristiche di razza le ha permesso di seguire e formare scrupolosamente tanti cuccioli equilibrati che le vogliono bene. Dal mondo del sociale, porta con sé una flessibilità di pensiero e una predisposizione all’ascolto non giudicante preziosissime per i percorsi con i binomi.</p>
+    </div>
+  </dialog>
+
   <script src="js/nav.js?v=7e6951a9" defer></script>
+  <script src="js/percorsi.js?v=46b9a6bb" defer></script>
   <script src="js/booking.js?v=5093ad8b" defer></script>
 </body>
 </html>

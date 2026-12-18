@@ -1094,3 +1094,16 @@ html[data-theme="dark"] .pillars-blog h1 { color: #f1f6f3; }
   .percorso-dialog.percorso-rect.percorso-lato[open] { grid-template-columns: auto minmax(0, 1fr); }
   .percorso-rect.percorso-lato .percorso-photo { width: 26rem; height: auto; max-height: none; align-self: center; margin-left: 1.2rem; aspect-ratio: var(--foto-ratio, 16 / 9); object-fit: cover; border-radius: 12px; }
 }
+
+/* Staff: pulsante e scheda biografia */
+.staff-more { margin-top: 1rem; padding: 0.5rem 1.15rem; border-radius: 999px; border: 1.5px solid var(--orange); background: transparent; color: #8f4a0f; font: inherit; font-size: 0.92rem; font-weight: 700; cursor: pointer; transition: background 0.18s ease, color 0.18s ease; }
+.staff-more:hover, .staff-more:focus-visible { background: var(--orange); color: #fff; }
+.staff-more:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+html[data-theme="dark"] .staff-more { color: #f0a15e; border-color: #f0a15e; }
+html[data-theme="dark"] .staff-more:hover, html[data-theme="dark"] .staff-more:focus-visible { background: #f0a15e; color: #14221b; }
+.staff-bio .percorso-photo { object-position: 38% 50%; }
+.percorso-body .staff-bio-name { margin: 0 0 0.1rem; font-family: "Playfair Display", Georgia, serif; font-weight: 700; font-size: clamp(1.5rem, 3vw, 1.9rem); color: var(--ink); }
+.percorso-body .staff-bio-motto { margin: 0 0 1.1rem; font-size: 1.02rem; font-weight: 600; font-style: italic; color: #b4611b; text-align: left; text-align-last: left; }
+html[data-theme="dark"] .staff-bio .staff-bio-name { color: #e6f1ea; }
+html[data-theme="dark"] .percorso-body .staff-bio-motto { color: #f0a15e; }
+.staff-bio-barbara .percorso-photo { object-position: 50% 52%; }

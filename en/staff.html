@@ -19,7 +19,7 @@
   <meta property="og:image" content="https://www.codeallaria.com/images/logo-quadrato.jpg">
   <link rel="preload" as="font" type="font/woff2" href="../fonts/playfair-display-700.woff2" crossorigin>
   <script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
-  <link rel="stylesheet" href="../css/style.css?v=c9afd597">
+  <link rel="stylesheet" href="../css/style.css?v=0db1bf9f">
 </head>
 <body class="page-light">
   <header class="site-header">
@@ -51,11 +51,13 @@
           <div class="staff-avatar"><img src="../images/staff-ombretta.jpg" width="420" height="420" alt="Ombretta smiling as she hugs a Lagotto dog in the woods"></div>
           <h2>Ombretta</h2>
           <p class="staff-role">ENCI dog trainer</p>
+          <button type="button" class="staff-more" data-dialog="s-ombretta">Read her bio</button>
         </article>
         <article class="staff-card">
           <div class="staff-avatar"><img src="../images/staff-barbara.jpg" width="420" height="420" alt="Barbara smiling in glasses and a yellow bucket hat"></div>
           <h2>Barbara</h2>
           <p class="staff-role">CSEN dog educator</p>
+          <button type="button" class="staff-more" data-dialog="s-barbara">Read her bio</button>
         </article>
         <img class="pillars-logo logo-light" src="../images/logo.jpg" width="1489" height="835" alt="Code all'Aria - Growing Together, Developmental Paths for Dogs">
         <img class="pillars-logo logo-dark" src="../images/logo-scuro.png" width="800" height="449" alt="" aria-hidden="true">
@@ -77,7 +79,30 @@
       }, { passive: true });
     })();
   </script>
+  <dialog class="booking percorso-dialog staff-bio" id="s-ombretta" aria-labelledby="s-ombretta-t">
+    <button type="button" class="booking-close" aria-label="Close">&times;</button>
+    <img class="percorso-photo" src="../images/staff-ombretta-bio.jpg" width="900" height="1200" alt="Ombretta crouching beside a Weimaraner lying on the grass" loading="lazy">
+    <div class="percorso-body">
+      <h2 id="s-ombretta-t" class="staff-bio-name">Ombretta</h2>
+      <p class="staff-bio-motto">determined by passion.</p>
+      <p>With a degree in Classics, she ended up almost by chance in logistics and sales. After years at a multinational, she left behind a daily routine that felt too tight for her to devote herself to her great passion, dogs, and she has never regretted it. An ENCI trainer since 2017, she is fixated on scent work and on education understood as a bond: the bond between an aware handler and, as a result, a fulfilled dog.</p>
+      <p>She has chosen to direct her work and her training towards individual handler-dog pairs or very small groups, so that each one gets the value it deserves. From her previous career she carefully keeps her organisation, her flexibility in complex situations and, above all, her attention to the client’s needs. Forget those experts who choose dog training in the vain hope of not having to deal with people: at Code all’Aria you will never lack availability and a listening ear.</p>
+    </div>
+  </dialog>
+
+  <dialog class="booking percorso-dialog staff-bio staff-bio-barbara" id="s-barbara" aria-labelledby="s-barbara-t">
+    <button type="button" class="booking-close" aria-label="Close">&times;</button>
+    <img class="percorso-photo" src="../images/staff-barbara-bio.jpg" width="747" height="1328" alt="Barbara smiling as she sits on a wooden staircase with a golden retriever and a white-and-brown dog" loading="lazy">
+    <div class="percorso-body">
+      <h2 id="s-barbara-t" class="staff-bio-name">Barbara</h2>
+      <p class="staff-bio-motto">who brings dreams together.</p>
+      <p>After a degree in Communication Sciences, she qualified as a Professional Educator and began a career in the field of disability that continues to this day. In 2018 she received her CSEN Dog Educator diploma. For over two years she ran a daycare for very happy dogs and, since 2021, together with Ombretta, the Code all’Aria play field. With creativity and enthusiasm, she has managed to combine her two professional interests, giving rise to the successful collaborations between Code all’Aria and several day centres.</p>
+      <p>In the canine field, her experience in communication, socialisation and breed characteristics has allowed her to carefully follow and train many well-balanced puppies who are very fond of her. From the social sector she brings a flexibility of thinking and a non-judgmental, listening attitude that are invaluable for the programmes with handler-dog pairs.</p>
+    </div>
+  </dialog>
+
   <script src="../js/nav.js?v=7e6951a9" defer></script>
+  <script src="../js/percorsi.js?v=46b9a6bb" defer></script>
   <script src="../js/booking.js?v=5093ad8b" defer></script>
 </body>
 </html>
